@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Rohini ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }body{
+  font-family:'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fde2e4, #fad2e1);
+  color:#4a2c2a;
+  overflow-x:hidden;
+}
+
+section{
+  min-height:100vh;
+  padding:80px 20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+h1, h2{
+  font-family:'Playfair Display', serif;
+  margin-bottom:20px;
+}
+
+/* HERO */
+.hero h1{
+  font-size:3rem;
+}
+
+.hero p{
+  font-size:1.2rem;
+  max-width:600px;
+}
+
+.scroll-btn{
+  margin-top:40px;
+  padding:12px 26px;
+  border:none;
+  border-radius:30px;
+  background:#ff7aa2;
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.scroll-btn:hover{
+  background:#ff4f87;
+}
+
+/* LETTER REVEAL */
+.letter-box{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  max-width:700px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.15);
+  display:none;
+  animation:fadeIn 1s ease forwards;
+}
+
+.reveal-btn{
+  padding:14px 30px;
+  border:none;
+  border-radius:30px;
+  background:#ff7aa2;
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+}
+
+/* TIMELINE */
+.timeline{
+  max-width:800px;
+  width:100%;
+}
+
+.event{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  margin:20px 0;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* GALLERY PLACEHOLDER */
+.gallery{
+  animation:fadeIn 1.5s ease;
+
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+  max-width:900px;
+  width:100%;
+}
+
+.photo-placeholder{
+  background:rgba(255,255,255,0.6);
+  border-radius:15px;
+  height:200px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#777;
+  font-size:0.9rem;
+}
+
+/* ALBUM IMAGES */
+.album-img{
+  width:100%;
+  max-width:220px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:all 1.2s ease;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+footer{
+  padding:40px 20px;
+  text-align:center;
+  background:#fbc4d9;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px)}
+  to{opacity:1; transform:translateY(0)}
+}
+/* FLOATING HEARTS */
+
+.heart{ position:fixed; bottom:-10px; font-size:20px; color:#ff5c8a; animation:floatUp 6s linear infinite; opacity:0.8; }
+
+@keyframes floatUp{ from{transform:translateY(0); opacity:1;} to{transform:translateY(-100vh); opacity:0;} }
+
+/* FINAL POPUP */ .popup{ position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); display:none; align-items:center; justify-content:center; z-index:999; }
+
+.popup-content{ background:white; padding:30px; border-radius:20px; text-align:center; max-width:350px; animation:fadeIn 1s ease; }
+
+.popup-content img{ width:100%; border-radius:15px; margin-bottom:15px; } .fade{opacity:0; transform:translateY(20px); animation:fadeUp 1.5s forwards;} @keyframes fadeUp{to{opacity:1; transform:translateY(0);}} </style>
+
+</head>
+<body><!-- BACKGROUND MUSIC --><audio id="bgMusic" loop>
+  <!-- Replace with your music file later -->
+  <source src="your-music.mp3" type="audio/mpeg">
+</audio><!-- HERO --><section class="hero">
+  <h1>Happy Birthday, Rohini ❤️</h1>
+  <p>
+    On this special day, I wanted to give you something simple,
+    soft, and full of love… just like you.
+  </p>
+  <button class="scroll-btn" onclick="playMusic(); document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+    Begin the Surprise
+  </button>
+</section><!-- LETTER REVEAL --><section id="letter">
+  <h2>A Letter For You 💌</h2>
+  <button class="reveal-btn" onclick="revealLetter()">Open My Heart</button>  <div class="letter-box" id="letterBox">
+    <p>
+      My love,
+<br><br>
+I hope this letter reaches you on your birthday. I am so absolutely happy that it's your birthday today and that I am with you! You're one of the best things that happened to me and you're lovely, you're beautiful, you're incredibly sexy, your mind is a world entirely to itself, worthy of being lost in and your eyes are so deep that Mariana trench feels shallow. I could write forever and ever on you, and this page would stretch like my arms while pulling you into a hug.
+<br><br>
+God bless the dinosaur that died to give birth to the coal that powered the light which shone on your face so that the world could see you when you arrived today, a few months before the due date.
+<br><br>
+I absolutely adore, love and care about you. May you grow and achieve the things you want this year and may you receive an abundance of kisses from me and other things as well (can't say if you show it to your friends 😋).
+<br><br>
+I love you and HAPPY BIRTHDAY 🎈🎂🎂🎈!
+<br><br>
+Forever yours,
+<br>
+Soumavo ❤️
+    </p>
+  </div>
+</section><!-- US OVER THIS YEAR ALBUM --><section>
+  <h2>Us Over This Year 📖💞</h2>
+  <p style="max-width:600px; margin-bottom:30px;">
+    A small collection of moments that made this year beautiful,
+    because every picture holds a piece of my heart.
+  </p>  <div class="gallery">
+    <img src="photo1.jpg" class="album-img fade">
+    <img src="photo2.jpg" class="album-img fade">
+    <img src="photo3.jpg" class="album-img fade">
+    <img src="photo4.jpg" class="album-img fade">
+    <img src="photo5.jpg" class="album-img fade">
+    <img src="photo6.jpg" class="album-img fade">
+
+
+  </div>
+</section><!-- FINAL MESSAGE --><section>
+  <h2>One Last Thing 💖</h2>
+  <p>
+    I don’t promise perfection.
+    <br>
+    I promise effort.
+    <br>
+    I promise love.
+    <br>
+    I promise you.
+  </p>
+  <button class="scroll-btn" onclick="document.getElementById('finalPopup').style.display='flex'">
+    One Final Surprise 🎁
+  </button>
+</section> 💖</h2>
+ 
+</section><footer>
+  Made with endless love by Soumavo ❤️
+</footer><script>
+  function revealLetter(){
+    document.getElementById('letterBox').style.display = 'block';
+  }
+
+  function playMusic(){
+    const music = document.getElementById('bgMusic');
+    music.currentTime = 50; // Start at 0:50
+    music.play();
+  }
+// Fade-in on scroll
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fade').forEach(el => observer.observe(el));
+</script><!-- FINAL POPUP --><div class="popup" id="finalPopup">
+  <div class="popup-content">
+    <img src="final.jpg" alt="Rohini">
+    <h2>Happy Birthday My Love 🎂❤️</h2>
+    <p>You are my today, my tomorrow, and my forever.</p>
+  </div>
+</div><script>
+  function revealLetter(){
+    document.getElementById('letterBox').style.display = 'block';
+  }
+
+  function playMusic(){
+    const music = document.getElementById('bgMusic');
+    music.currentTime = 50;
+    music.play();
+  }
+
+  // Floating hearts
+  setInterval(()=>{
+    const heart=document.createElement('div');
+    heart.className='heart';
+    heart.innerHTML='❤️';
+    heart.style.left=Math.random()*100+'vw';
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),6000);
+  },500);
+
+  // Show popup after letter is opened
+  function showFinalPopup(){
+    setTimeout(()=>{
+      document.getElementById('finalPopup').style.display='flex';
+    },3000);
+  }
+
+  // Show popup after letter is opened
+  (()=>{
+    document.getElementById('finalPopup').style.display='flex';
+  },15000);
+</script></body>
+</html>
